@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no" />
+    <title>自己紹介ページ</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="main.js" defer></script>
+  </head>
+
+  <body>
+    <div id="opening-layer">
+      <div class="opening-content">
+        <div class="opening-logo">Hone's Portfolio</div>
+        <button id="js-start-btn" class="start-btn">OPEN THE PIANO</button>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="header-container">
+        <div class="header-logo">Portfolio</div>
+        
+        <button class="menu-trigger" id="js-menu-trigger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="header-nav" id="js-header-nav">
+          <ul>
+            <li><a href="#profile">プロフィール</a></li>
+            <li><a href="#work">実績・仕事</a></li>
+            <li><a href="#skill">スキル</a></li>
+            <li><a href="#details">趣味</a></li>
+            <li><a href="#history">経歴</a></li>
+            <li><a href="#quote">名言</a></li>
+            <li><a href="#contact">コンタクト</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="profile" class="fade-in-target">
+        <div class="profile-container">
+          
+          <div class="profile-text">
+            <div class="piano-key" data-frequency="261.63">
+              <h1>名前：橋本 瑠星</h1>
+            </div>
+            <p class="section-lead">
+              好きなことは<strong>極める</strong>まで突き詰める。<br>苦手なことは<strong>効率</strong>を求める。
+            </p>
+            <p class="profile-description">
+              普段はゲームデバッグの現場で、不具合を網羅的に検証する仕事をしています。その視点を活かして、現在はWebのフロントエンド開発に取り組んでいます。デザインの美しさはもちろんですが、裏側のコードまで無駄なく綺麗に整えることで、触った人が直感的に「使いやすい」と感じる、ノイズのないサイト制作を大切にしております。 
+            </p>
+            
+            <div class="secret-trigger">
+              <p class="thanks-message">🎉 見つけてくださり、ありがとうございます！</p>
+            </div>
+            
+            <div class="secret-status">
+              <h4>🔓 シークレットデータ：橋本瑠星の特性・強み</h4>
+              <ul>
+                <li>探求心：好きなことは、裏側のロジックまで100%理解するまで突き詰める執念。</li>
+                <li>長期記憶力：過去に検収した仕様や、一度触れたコードの構造を深く脳内に保持する力。</li>
+                <li>暗算：データの変化やコードの条件分岐を、脳内で高速にシミュレーションする計算力。</li>
+                <li>集中力：ゾーンに入ると周囲のノイズが完全に消え去る、圧倒的な没頭力。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="profile-media">
+            <img src="img/profile-main.jpg" alt="プロフィールの画像" class="portfolio-img" />
+          </div>
+
+        </div>
+      </section>
+
+      <section id="work" class="fade-in-target">
+        <div class="piano-key" data-frequency="293.66">
+          <h2>実績・仕事</h2>
+        </div>
+        
+        <h3 class="section-sub-title">QAエンジニア能力 ＆ 開発実績</h3>
+        <p class="section-lead">
+          現役のゲームデバッガーとしての精密な検証視点と、Web制作のスキルを掛け合わせた実績一覧です。<br>
+          カテゴリボタンを押すことで、ページ遷移なしで動的に実績をフィルタリングできます。
+        </p>
+
+        <div class="filter-wrapper">
+          <button class="filter-btn is-active" data-filter="all">すべて</button>
+          <button class="filter-btn" data-filter="web">Web制作</button>
+          <button class="filter-btn" data-filter="qa">デバッグ・QA</button>
+        </div>
+
+        <div class="works-grid">
+          <div class="works-card" data-category="web">
+            <div class="card-badge">Web制作</div>
+            <h3>ポートフォリオWebサイト</h3>
+            <dl class="works-details">
+              <dt>制作期間</dt>
+              <dd>約15日（2026年4月～6月）</dd>
+              <dt>担当範囲</dt>
+              <dd>デザイン / コーディング / 音響設計</dd>
+              <dt>こだわり</dt>
+              <dd>Web Audio APIによるリアルタイム音響合成、および入力離脱を徹底的に防ぐtouchedフラグ式の高機能バリデーションを完全フルスクラッチで実装。</dd>
+            </dl>
+          </div>
+
+          <div class="works-card" data-category="web">
+            <div class="card-badge">Web制作</div>
+            <h3>カフェ店舗公式ホームページ（架空）</h3>
+            <dl class="works-details">
+              <dt>制作期間</dt>
+              <dd>3日間（自主制作）</dd>
+              <dt>担当範囲</dt>
+              <dd>ワイヤーフレーム作成 / コーディング</dd>
+              <dt>こだわり</dt>
+              <dd>親族からの委託案件を想定した架空カフェサイト。スマホ表示を最優先したMobile First設計。全画像の遅延読み込み（Lazy Load）で高速化を達成。</dd>
+            </dl>
+          </div>
+
+          <div class="works-card" data-category="qa">
+            <div class="card-badge">デバッグ・QA</div>
+            <h3>ソーシャルゲーム FQA検収</h3>
+            <dl class="works-details">
+              <dt>参画期間</dt>
+              <dd>2025年10月 〜 現在</dd>
+              <dt>担当範囲</dt>
+              <dd>マスターデバッグ / 不具合検出 / バグ票起票</dd>
+              <dt>こだわり</dt>
+              <dd>大手配信タイトルにて新機能リリースの検証を担当。境界値テストやエッジケースの深掘りにより、リリース直前の致命的な進行不能不具合を多数検出。</dd>
+            </dl>
+          </div>
+
+          <div class="works-card" data-category="qa">
+            <div class="card-badge">デバッグ・QA</div>
+            <h3>ECサイト システムテスト（自主検証）</h3>
+            <dl class="works-details">
+              <dt>検証期間</dt>
+              <dd>3日間（2026年6月）</dd>
+              <dt>担当範囲</dt>
+              <dd>テストケース作成 / 決済・カート遷移の網羅検証</dd>
+              <dt>こだわり</dt>
+              <dd>Web制作の実務を想定し、ECサイト特有のカート離脱やユーザー権限の遷移に伴う仕様予測テストケースを自作。エッジケースのブラックボックステストを実行し、Jiraフォーマットのバグ票レポートに可視化。</dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section id="skill" class="fade-in-target">
+        <div class="piano-key" data-frequency="329.63">
+          <h2>学習中のスキル</h2>
+        </div>
+        <h3 class="section-sub-title">保有・勉強中の技術</h3>
+        <ul class="content-box">
+          <li>HTML / CSS</li>
+          <li>JavaScript</li>
+          <li>今後：Python, Web開発など</li>
+        </ul>
+      </section>
+
+      <section id="details" class="fade-in-target">
+        <div class="piano-key" data-frequency="349.23">
+          <h2>趣味</h2>
+        </div>
+        <h3 class="section-sub-title">プライベートの熱中事</h3>
+        <ul class="content-box">
+          <li>ゲーム</li>
+          <li>アニメ鑑賞</li>
+          <li>ピアノ</li>
+        </ul>
+        <img src="https://picsum.photos/id/1082/900/400" alt="趣味のイメージ" class="portfolio-img hobby-img fade-in-target" />
+      </section>
+
+      <section id="history" class="fade-in-target">
+        <div class="piano-key" data-frequency="392.00">
+          <h2>経歴</h2>
+        </div>
+        <h3 class="section-sub-title">これまでの歩み</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>学歴,職歴</th>
+              <th>学校,企業名</th>
+              <th>在籍期間</th>
+              <th>おこなった事</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>学歴</td>
+              <td>Vantanゲームアカデミー</td>
+              <td>2021/04入学～2024/03卒業</td>
+              <td>ゲームプログラム総合学科<br />プログラミング,企画,シナリオライティング</td>
+            </tr>
+            <tr>
+              <td>職歴</td>
+              <td>株式会社PLACT</td>
+              <td>2021/09入社～2024/10退職</td>
+              <td>プラスチック製品の検品,粉砕による再利用,納品作業</td>
+            </tr>
+            <tr>
+              <td>職歴</td>
+              <td>銀のさら</td>
+              <td>2023/11入社～2024/03退職</td>
+              <td>メイキングスタッフ</td>
+            </tr>
+            <tr>
+              <td>職歴</td>
+              <td>カラオケまねきねこ</td>
+              <td>2024/12入社～2025/10退職</td>
+              <td>接客,メイキングスタッフ</td>
+            </tr>
+            <tr>
+              <td>職歴</td>
+              <td>株式会社IMAGICA GEEQ</td>
+              <td>2025/10入社～在籍中</td>
+              <td>ゲームデバッグ</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="quote" class="fade-in-target">
+        <div class="piano-key" data-frequency="440.00">
+          <h2>好きな名言</h2>
+        </div>
+        <h3 class="section-sub-title">座右の銘</h3>
+        <blockquote class="fade-in-target" data-meaning="地位の高い者は、それに応じた社会的責任を負うという道徳等の方針">
+          ノブレス・オブリージュ(noblesse oblige)
+        </blockquote>
+        <div id="meaning-popup" class="meaning-box"></div>
+      </section>
+
+      <section id="faq" class="fade-in-target">
+        <div class="piano-key" data-frequency="523.25">
+          <h2>よくある質問</h2>
+        </div>
+        <h3 class="section-sub-title">FAQ</h3>
+        <p class="section-lead">これまでの実務経験やWeb制作に関する、よくあるご質問とお答えです。</p>
+
+        <div class="faq-container">
+          <div class="faq-item">
+            <button class="faq-question">Q. ゲームデバッグの経験はWeb制作にどう活かされますか？</button>
+            <div class="faq-answer">
+              <p>A. 境界値テスト（入力フォームの文字数制限やバグが起きやすい数値の検証）や、異常系テスト（通信切断時の挙動など）のノウハウをそのままWeb制作の品質管理（QA）に直結させることができます。不具合を未然に防ぐ堅牢なコーディングをお約束します。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">Q. 納期はどれくらい必要ですか？</button>
+            <div class="faq-answer">
+              <p>A. ランディングページ（LP）であれば実働5〜7日程度、5ページ程度の中規模サイトであれば2〜3週間ほどが目安となります。案件の規模や仕様の複雑さによって柔軟に調整可能ですので、お気軽にご相談ください。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <button id="dark-mode-toggle">モード切替</button>
+
+      <section id="contact" class="fade-in-target">
+        <div class="piano-key" data-frequency="493.88">
+          <h2>コンタクト</h2>
+        </div>
+        <form class="contact-form" id="js-form">
+          <div class="form-group">
+            <label for="name">お名前</label>
+            <input type="text" id="name" required placeholder="山田 太郎" />
+            <span class="error-text" id="name-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">メールアドレス</label>
+            <input type="email" id="email" required placeholder="example@email.com" />
+            <span class="error-text" id="email-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">メッセージ</label>
+            <textarea id="message" required rows="5" placeholder="ここにメッセージを入力してください"></textarea>
+            <span class="error-text" id="message-error"></span>
+          </div>
+          <button type="submit" class="submit-btn" id="js-submit-btn">メッセージを送信する</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <p>&copy; 2026 Rusei Hashimoto. All Rights Reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
