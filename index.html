@@ -97,6 +97,31 @@
           <h2>実績・仕事</h2>
         </div>
 
+        <div
+          class="service-notice"
+          style="
+            background: #f8f9fa;
+            border-left: 4px solid #007bff;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 4px 4px 0;
+          "
+        >
+          <p style="margin: 0; font-weight: bold; font-size: 15px">
+            💡 軽微なサイト更新・修正対応もお任せください
+          </p>
+          <p
+            style="
+              margin: 8px 0 0 0;
+              font-size: 14px;
+              line-height: 1.6;
+              color: #444;
+            "
+          >
+            既存サイトの画像差し替え・テキスト修正・パーツ単位のコーディングも迅速に対応いたします。作業前後のバックアップおよび他セクションへのレイアウト崩れチェックを徹底し、安全に納品いたします。
+          </p>
+        </div>
+
         <h3 class="section-sub-title">QAエンジニア能力 ＆ 開発実績</h3>
         <p class="section-lead">
           現役のゲームデバッガーとしての精密な検証視点と、Web制作のスキルを掛け合わせた実績一覧です。<br />
@@ -105,11 +130,76 @@
 
         <div class="filter-wrapper">
           <button class="filter-btn is-active" data-filter="all">すべて</button>
-          <button class="filter-btn" data-filter="web">Web制作</button>
+          <button class="filter-btn" data-filter="web">Web制作・開発</button>
           <button class="filter-btn" data-filter="qa">デバッグ・QA</button>
         </div>
 
         <div class="works-grid">
+          <!-- 1. 調香フォーミュラ計算＆ラボ管理システム (SPA) -->
+          <div class="works-card" data-category="web">
+            <div class="card-badge">Web開発 / SPA</div>
+            <h3>調香フォーミュラ計算＆ラボ管理システム</h3>
+            <dl class="works-details">
+              <dt>制作期間</dt>
+              <dd>自主開発（Vite + Vanilla JS + SCSS）</dd>
+              <dt>担当範囲</dt>
+              <dd>
+                要件定義 / UI・UX設計 / フロントエンド実装 / 音声・描画ロジック
+              </dd>
+              <dt>こだわり</dt>
+              <dd>
+                調香師の実務を想定した高機能SPA。賦香率・原価のリアルタイム自動計算エンジンに加え、Chart.jsによる香気ピラミッド/揮発曲線/官能レーダーチャートの多角的データ可視化、html2pdf.jsによるA4ラボシート自動発行、Web
+                Speech
+                APIを活用した音声認識ナビ調香機能を実装。IFRA安全基準・光毒性・溶媒濃度のリアルタイム検知バリデーションや、レシピ系譜ツリー、JSONバックアップ復元など実用性に特化した堅牢なロジックを完全スクラッチで構築。
+              </dd>
+            </dl>
+
+            <div
+              class="work-links"
+              style="
+                display: flex;
+                gap: 10px;
+                margin-top: 15px;
+                flex-wrap: wrap;
+              "
+            >
+              <a
+                href="https://perfume-generator-three.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-demo"
+                style="
+                  padding: 8px 16px;
+                  background: #333;
+                  color: #fff;
+                  text-decoration: none;
+                  border-radius: 4px;
+                  font-size: 14px;
+                "
+              >
+                Webアプリを開く
+              </a>
+              <a
+                href="https://github.com/endypony122-ship-it/perfume-generator"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-github"
+                style="
+                  padding: 8px 16px;
+                  background: #fff;
+                  color: #333;
+                  border: 1px solid #333;
+                  text-decoration: none;
+                  border-radius: 4px;
+                  font-size: 14px;
+                "
+              >
+                GitHub（コード確認）
+              </a>
+            </div>
+          </div>
+
+          <!-- 2. ポートフォリオWebサイト -->
           <div class="works-card" data-category="web">
             <div class="card-badge">Web制作</div>
             <h3>ポートフォリオWebサイト</h3>
@@ -126,6 +216,7 @@
             </dl>
           </div>
 
+          <!-- 3. カフェ店舗公式ホームページ（架空） -->
           <div class="works-card" data-category="web">
             <div class="card-badge">Web制作</div>
             <h3>カフェ店舗公式ホームページ（架空）</h3>
@@ -136,14 +227,59 @@
               <dd>要件定義 / BEM設計 / コーディング (Vite + Sass)</dd>
               <dt>こだわり</dt>
               <dd>
-                「喫茶 猫葉庵」を想定した架空サイト。Vite +
+                「喫茶 猫葉庵」を想定した多ページ構成サイト。Vite +
                 Sassを用いたモダンな開発環境で構築。Mobile Firstを前提としたCSS
-                Gridレイアウトに加え、JavaScriptのIntersection
-                Observerによる遅延読み込み、および二重送信防止機能付きの高機能フォームを実装。
+                Gridレイアウトに加え、Intersection
+                Observerによるスクロール連動フェードイン、お品書きの動的カテゴリ絞り込み、およびtouchedフラグ・二重送信防止付きの高機能フォームを実装。
               </dd>
             </dl>
+
+            <div
+              class="work-links"
+              style="
+                display: flex;
+                gap: 10px;
+                margin-top: 15px;
+                flex-wrap: wrap;
+              "
+            >
+              <a
+                href="https://cat-cafe-omega.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-demo"
+                style="
+                  padding: 8px 16px;
+                  background: #333;
+                  color: #fff;
+                  text-decoration: none;
+                  border-radius: 4px;
+                  font-size: 14px;
+                "
+              >
+                Webサイトを見る
+              </a>
+              <a
+                href="https://github.com/endypony122-ship-it/cat-cafe"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-github"
+                style="
+                  padding: 8px 16px;
+                  background: #fff;
+                  color: #333;
+                  border: 1px solid #333;
+                  text-decoration: none;
+                  border-radius: 4px;
+                  font-size: 14px;
+                "
+              >
+                GitHub（コード確認）
+              </a>
+            </div>
           </div>
 
+          <!-- 4. ソーシャルゲーム FQA検収 -->
           <div class="works-card" data-category="qa">
             <div class="card-badge">デバッグ・QA</div>
             <h3>ソーシャルゲーム FQA検収</h3>
@@ -154,22 +290,7 @@
               <dd>マスターデバッグ / 不具合検出 / バグ票起票</dd>
               <dt>こだわり</dt>
               <dd>
-                大手配信タイトルにて新機能リリースの検証を担当。境界値テストやエッジケースの深掘りにより、リリース直前の致命的な進行不能不具合を多数検出。
-              </dd>
-            </dl>
-          </div>
-
-          <div class="works-card" data-category="qa">
-            <div class="card-badge">デバッグ・QA</div>
-            <h3>ECサイト システムテスト（自主検証）</h3>
-            <dl class="works-details">
-              <dt>検証期間</dt>
-              <dd>3日間（2026年6月）</dd>
-              <dt>担当範囲</dt>
-              <dd>テストケース作成 / 決済・カート遷移の網羅検証</dd>
-              <dt>こだわり</dt>
-              <dd>
-                Web制作の実務を想定し、ECサイト特有のカート離脱やユーザー権限の遷移に伴う仕様予測テストケースを自作。エッジケースのブラックボックステストを実行し、Jiraフォーマットのバグ票レポートに可視化。
+                大手配信タイトルにて新機能リリースの検証を担当。境界値テストやエッジケースの深掘りにより、リリース直前の致命的な進行不能不具合を多数検出。この網羅的テストの視点をWeb制作の表示崩れ防止・バリデーション設計に直結させています。
               </dd>
             </dl>
           </div>
@@ -178,13 +299,26 @@
 
       <section id="skill" class="fade-in-target">
         <div class="piano-key" data-frequency="329.63">
-          <h2>学習中のスキル</h2>
+          <h2>保有・学習スキル</h2>
         </div>
-        <h3 class="section-sub-title">保有・勉強中の技術</h3>
+        <h3 class="section-sub-title">開発技術 ＆ 活用ライブラリ</h3>
         <ul class="content-box">
-          <li>HTML / CSS</li>
-          <li>JavaScript</li>
-          <li>今後：Python, Web開発など</li>
+          <li>
+            <strong>言語・マークアップ：</strong> HTML5, CSS3, SCSS/Sass,
+            JavaScript (ES6+)
+          </li>
+          <li>
+            <strong>ビルド・開発環境：</strong> Vite, Git / GitHub, Vercel
+          </li>
+          <li>
+            <strong>Web API / ライブラリ：</strong> Chart.js（データ可視化）,
+            html2pdf.js（PDF自動生成）, Web Audio API, Web Speech
+            API（音声認識・合成）
+          </li>
+          <li>
+            <strong>QA・設計手法：</strong> BEM設計, レスポンシブ対応（Mobile
+            First）, 境界値・異常系ブラックボックステスト
+          </li>
         </ul>
       </section>
 
@@ -195,8 +329,9 @@
         <h3 class="section-sub-title">プライベートの熱中事</h3>
         <ul class="content-box">
           <li>ゲーム</li>
-          <li>アニメ鑑賞</li>
+          <li>自家挽きコーヒー</li>
           <li>ピアノ</li>
+          <li>調香,香水収集</li>
         </ul>
         <img
           src="img/piano-main.jpg"
@@ -311,6 +446,21 @@
       <section id="contact" class="fade-in-target">
         <div class="piano-key" data-frequency="493.88">
           <h2>コンタクト</h2>
+          <div
+            class="contact-notice"
+            style="
+              margin-bottom: 20px;
+              font-size: 14px;
+              color: #666;
+              line-height: 1.6;
+            "
+          >
+            <p>
+              ※クラウドソーシング（クラウドワークス・ランサーズ等）経由でご覧いただいている方は、プラットフォームの利用規約に基づき、<strong
+                >各プラットフォーム内のメッセージ機能よりご連絡ください。</strong
+              >
+            </p>
+          </div>
         </div>
         <form class="contact-form" id="js-form">
           <div class="form-group">
